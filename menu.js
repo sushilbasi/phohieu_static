@@ -18,7 +18,7 @@ const MENU = [
       { code: "A10", name: "Shrimp on Sugar Cane", vi: "Chạo tôm", price: "11.00" },
       { code: "A11", name: "Mango Salad", vi: "Gỏi xoài", price: "13.00", flags: "p" },
       { code: "A12", name: "Fried Tofu", vi: "Tàu hũ chiên", price: "12.00", flags: "p" },
-      { code: "A13", name: "Deep Fried Breaded Shrimp", vi: "Tôm tẩm bột chiên giòn", price: "11.00", flags: "p" },
+      { code: "A13", name: "Deep Fried Breaded Shrimp", vi: "Tôm tẩm bột chiên giòn", price: "11.00", flags: "" },
     ],
   },
   {
